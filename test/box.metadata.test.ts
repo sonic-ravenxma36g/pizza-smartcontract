@@ -28,8 +28,8 @@ describe('Box Metadata Tests', function () {
     }
   })
 
-  // scale this up to test the distribution below
-  const scaling = 50 // 8750 will fill the whole set (if you have enough eth in your wallet)
+  // TESTING: scale this up to test the distribution below
+  const scaling = 5 // 8750 will fill the whole set (if you have enough eth in your wallet)
   const mint_block = 5 // 50 will fill the whole set
 
   it('Should return a valid token uri', async () => {
@@ -59,8 +59,7 @@ describe('Box Metadata Tests', function () {
       if (i % 100 === 0) {
         const purchasePrice = price.toString() / 10 ** 18
         console.log(
-          `purchased: ${i} BTC: ${purchasePrice / 0.03} ETH: ${purchasePrice} USD: ${
-            purchasePrice * 2000
+          `purchased: ${i} BTC: ${purchasePrice / 0.03} ETH: ${purchasePrice} USD: ${purchasePrice * 2000
           } at block: ${await ethers.provider.getBlockNumber()}`,
         )
       }
